@@ -55,7 +55,43 @@ Overtraining the model to our created dataset (high accuracy with training data 
 
 Creating unrealistic data (too homogenous) 
 
- 
+# Tasks
+
+## Data collection
+
+Setting up server on aws (Shaafici Ali) 
+
+Registering domain (Shaafici Ali) 
+
+Setting ns records to dnsexfiltration (Shaafici Ali) 
+
+Getting dnsexfiltration server to run on aws (Shaafici Ali) 
+
+Generate benign queries using list of most popular websites  
+
+Generate malicious queries using DNS exfiltrate on our personal server 
+
+Label benign and malicious query data and combine them into one document for training 
+
+Choose appropriate database and store labelled data 
+
+## Model building
+
+K-NN (Filip)	 
+
+Random Forest (Filip) 
+
+SVM (Botrel) 
+
+Gradient Boost Tree (Shaafici Ali) 
+
+Logistic Regression (Sebastian) 
+
+Optimize each machine learning model(team effort) 
+
+## Deployment
+
+TBD
 
 # Legal and social issues. 
 
