@@ -4,7 +4,7 @@ Initial meeting with Miguel Garzon. Basic overview about the project and what it
 
  
 
-1/17/2021 Meeting Minutes 11:00am  - 12:30am: 
+# 1/17/2021 Meeting Minutes 11:00am  - 12:30am: 
 
 Decided on team roles 
 
