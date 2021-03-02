@@ -1,4 +1,4 @@
-1/11/2021 Meeting Minutes 2:45pm – 3:00pm: 
+## 1/11/2021 Meeting Minutes 2:45pm – 3:00pm: 
 
 Initial meeting with Miguel Garzon. Basic overview about the project and what its about. 
 
