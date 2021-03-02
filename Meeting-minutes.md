@@ -1,10 +1,10 @@
-## 1/11/2021 Meeting Minutes 2:45pm – 3:00pm: 
+## 1/11/2021 Meeting Minutes 2:45pm – 3:00pm 
 
 Initial meeting with Miguel Garzon. Basic overview about the project and what its about. 
 
  
 
-## 1/17/2021 Meeting Minutes 11:00am  - 12:30am: [Miguel]
+## 1/17/2021 Meeting Minutes 11:00am  - 12:30am [Miguel]
 
 Decided on team roles 
 
@@ -34,7 +34,7 @@ Tasks discussed.
 
 
 
-## 2/1/2021 Meeting Minutes 1:30pm – 2:00pm: [Miguel]
+## 2/1/2021 Meeting Minutes 1:30pm – 2:00pm [Miguel]
 
 Topics discussed: 
 
@@ -50,7 +50,7 @@ Generate benign queries using list of most popular websites.
 
 
 
-## 2/12/2021 Meeting Minutes 7:00pm – 7:30pm: [Alireza]
+## 2/12/2021 Meeting Minutes 7:00pm – 7:30pm [Alireza]
 
 Topics discussed: 
 
