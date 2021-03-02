@@ -56,5 +56,5 @@ Topics discussed:
 
 Update traceability of our progress on GitHub
 
-Update our work progress on what has been done and what we have to do by the end of this semester.
+Explain our work progress on what has been done and what we have to do by the end of this semester.
 
