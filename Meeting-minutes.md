@@ -58,3 +58,13 @@ Update traceability of our progress on GitHub
 
 Explain our work progress on what has been done and what we have to do by the end of this semester.
 
+
+## 4/6/2021 Meeting Minutes 1pm – 2pm [Team meeting]
+
+Topics discussed: 
+
+Finalize data collection for benign data and clean dataset
+
+Prepare our machine learning models with training data
+
+Explain our work progress on what has been done and what we have to do by the end of this semester.
