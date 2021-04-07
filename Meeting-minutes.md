@@ -59,7 +59,7 @@ Update traceability of our progress on GitHub
 Explain our work progress on what has been done and what we have to do by the end of this semester.
 
 
-## 4/6/2021 Meeting Minutes 1pm – 2pm [Team meeting]
+## 4/6/2021 Meeting Minutes 1pm – 2pm [Team]
 
 Topics discussed: 
 
