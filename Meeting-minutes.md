@@ -74,7 +74,7 @@ Explained our work progress on what has been done and what we have to do by the 
 
 Topics discussed: 
 
-Discussed about some issues with pySpark.
+Discussed about some issues with pySpark / jupyter 
 
 Updated and discussed on our presentation. 
 
