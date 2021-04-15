@@ -8,9 +8,9 @@ Initial meeting with Miguel Garzon. Basic overview about the project and what it
 
 Decided on team roles 
 
-completed most of outline for wiki 
+Completed most of outline for wiki 
 
-discussed direction of project and next steps 
+Discussed direction of project and next steps 
 
  
 
@@ -18,7 +18,7 @@ discussed direction of project and next steps
 
 Topics discussed: 
 
-Update on server progress. 
+Updated on server progress. 
 
 Finishing up setting up dnsexfiltration 
 
@@ -38,15 +38,15 @@ Tasks discussed.
 
 Topics discussed: 
 
-Update on server progress. 
+Updated on server progress. 
 
 Machine learning pipelines added.
 
 Data collection process to be able to:
 
-Generate malicious queries using DNS exfiltrate on our personal server
+Generated malicious queries using DNS exfiltrate on our personal server
 
-Generate benign queries using list of most popular websites.
+Generated benign queries using list of most popular websites.
 
 
 
@@ -54,9 +54,9 @@ Generate benign queries using list of most popular websites.
 
 Topics discussed: 
 
-Update traceability of our progress on GitHub
+Updated traceability of our progress on GitHub
 
-Explain our work progress on what has been done and what we have to do by the end of this semester.
+Explained our work progress on what has been done and what we have to do by the end of this semester.
 
 
 ## 4/6/2021 Meeting Minutes 1pm – 2pm [Team]
@@ -67,4 +67,15 @@ Finalize data collection for benign data and clean dataset
 
 Prepare our machine learning models with training data
 
-Explain our work progress on what has been done and what we have to do by the end of this semester.
+Explained our work progress on what has been done and what we have to do by the end of this semester.
+
+
+## 4/11/2021 Meeting Minutes 7:15pm – 7:45pm [Team]
+
+Topics discussed: 
+
+Discussed about some issues with pySpark.
+
+Updated and discussed on our presentation. 
+
+Explained our work progress on what has been done and what we have to do by the end of this semester.
