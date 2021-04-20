@@ -79,3 +79,16 @@ Discussed about some issues with pySpark / jupyter
 Updated and discussed on our presentation. 
 
 Explained our work progress on what has been done and what we have to do by the end of this semester.
+
+## 4/19/2021 Meeting Minutes: 1:45pm - 2:15pm
+
+Topics Discussed:
+
+Debriefed about progress with first semester
+
+Discussed improvements to dataset as well as machine learning models
+
+Discussed client needs
+
+
+
