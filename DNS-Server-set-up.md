@@ -13,7 +13,7 @@ We first created an ec2 instance using the following setting:
 ### Step 2:security group
 Once the ec2 instance is running it is important for our instance to actually be reachable from
 the internet. We created a security group in AWS and associated that security group 
-with our ec2-instance
+with our ec2-instance. This security group has two settings
 
 
 
